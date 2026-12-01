@@ -7,7 +7,7 @@
   <meta name="theme-color" content="#121212">
   <meta name="color-scheme" content="dark">
   <title>Michel Hilgemberg | Links</title>
-  <meta name="description" content="Links da IA Sem Frescura: Black Friday Agentes de IA de Verdade e grupo gratuito no WhatsApp.">
+  <meta name="description" content="Links da IA Sem Frescura: Gravação da imersão Agentes de IA de Verdade e grupo gratuito no WhatsApp.">
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="fotos/logo_simbol.png">
@@ -122,8 +122,8 @@
       color: var(--liga-muted);
     }
 
-    /* Card de destaque: Black Friday (Jade com texto #121212) */
-    .card-black {
+    /* Card de destaque: gravação da imersão */
+    .card-featured {
       position: relative;
       display: flex;
       flex-direction: column;
@@ -139,17 +139,17 @@
       transition: transform 0.25s ease, filter 0.25s ease;
     }
 
-    .card-black:hover {
+    .card-featured:hover {
       transform: translateY(-2px);
       filter: brightness(1.08);
     }
 
-    .card-black:focus-visible {
+    .card-featured:focus-visible {
       outline: 3px solid var(--liga-text);
       outline-offset: 4px;
     }
 
-    .card-black .orbit {
+    .card-featured .orbit {
       position: absolute;
       width: 170px;
       height: 170px;
@@ -160,7 +160,7 @@
       pointer-events: none;
     }
 
-    .card-black .orbit::before {
+    .card-featured .orbit::before {
       content: "";
       position: absolute;
       inset: 28px;
@@ -168,7 +168,7 @@
       border-radius: 50%;
     }
 
-    .card-black .orbit::after {
+    .card-featured .orbit::after {
       content: "";
       position: absolute;
       width: 10px;
@@ -179,7 +179,7 @@
       background: var(--liga-page);
     }
 
-    .card-black .eyebrow {
+    .card-featured .eyebrow {
       display: inline-flex;
       align-items: center;
       gap: 8px;
@@ -194,14 +194,14 @@
       letter-spacing: 0.14em;
     }
 
-    .card-black h2 {
+    .card-featured h2 {
       font-size: 1.9rem;
       font-weight: 700;
       line-height: 1.05;
       letter-spacing: -0.045em;
     }
 
-    .card-black .card-sub {
+    .card-featured .card-sub {
       font-size: 0.95rem;
       font-weight: 500;
       line-height: 1.35;
@@ -209,7 +209,7 @@
       color: color-mix(in srgb, var(--liga-page) 82%, var(--liga-jade));
     }
 
-    .card-black .card-foot {
+    .card-featured .card-foot {
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -221,23 +221,42 @@
       font-weight: 700;
     }
 
-    .card-black .card-date {
+    .card-featured .card-benefits {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 6px;
+    }
+
+    .card-featured .card-access {
       display: inline-flex;
       align-items: center;
       gap: 8px;
     }
 
-    .card-black .card-cta {
+    .card-featured .card-guarantee {
+      padding: 3px 9px;
+      border: 1px solid rgba(18, 18, 18, 0.25);
+      border-radius: 99px;
+      font-size: 0.75rem;
+    }
+
+    .card-featured .card-cta {
       display: inline-flex;
       align-items: center;
       gap: 8px;
     }
 
-    .card-black .card-cta svg {
+    .card-featured .card-access svg,
+    .card-featured .card-cta svg {
+      flex-shrink: 0;
+    }
+
+    .card-featured .card-cta svg {
       transition: transform 0.25s ease;
     }
 
-    .card-black:hover .card-cta svg {
+    .card-featured:hover .card-cta svg {
       transform: translateX(4px);
     }
 
@@ -345,36 +364,37 @@
         <h1 class="text-[1.75rem] font-bold tracking-[-0.04em] text-center mb-2">
           Michel Hilgemberg<span class="text-liga-jade" aria-hidden="true">.</span>
         </h1>
-        <p class="text-[15px] font-light text-liga-muted text-center leading-relaxed max-w-[300px]">
-          IA prática pra você usar hoje, sem frescura.
-        </p>
-
-        <p class="text-[13px] font-medium text-liga-muted text-center mt-3">
-          + de <span class="text-liga-text font-bold">1.500 pessoas</span> aprendem IA comigo
-        </p>
+        <div class="flex max-w-[300px] flex-col gap-2 text-center text-liga-muted leading-5">
+          <p class="text-[15px] font-light">
+            IA prática pra você usar hoje, sem frescura.
+          </p>
+          <p class="text-[13px] font-medium">
+            + de <span class="text-liga-text font-bold">1.500 pessoas</span> aprendem IA comigo
+          </p>
+        </div>
       </div>
 
       <!-- Botões -->
       <div class="fade-in w-full flex flex-col gap-4">
 
-        <!-- Card 1: Black Friday · Agentes de IA de Verdade -->
-        <a href="https://blackfriday.ligadaia.com/?utm_source=instagram-michel&utm_medium=bio&utm_campaign=black-friday"
-          target="_blank" rel="noopener noreferrer" class="card-black fade-in">
+        <!-- Card 1: gravação de Agentes de IA de Verdade -->
+        <a href="https://imersao-agentes.ligadaia.com/?utm_source=instagram-michel&amp;utm_medium=bio&amp;utm_campaign=gravacao"
+          target="_blank" rel="noopener noreferrer" class="card-featured fade-in">
           <span class="orbit" aria-hidden="true"></span>
-          <span class="eyebrow">Black Friday</span>
+          <span class="eyebrow">Gravação da imersão</span>
           <h2>Agentes de IA de Verdade.</h2>
           <p class="card-sub">Seu time de agentes de IA no WhatsApp em 30 minutos.</p>
           <div class="card-foot">
-            <span class="card-date">
-              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
-                <line x1="16" y1="2" x2="16" y2="6"></line>
-                <line x1="8" y1="2" x2="8" y2="6"></line>
-                <line x1="3" y1="10" x2="21" y2="10"></line>
-              </svg>
-              Imersão · 28/11
-            </span>
+            <div class="card-benefits">
+              <span class="card-access">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"></path>
+                </svg>
+                Acesso imediato e vitalício
+              </span>
+              <span class="card-guarantee">Garantia de 7 dias</span>
+            </div>
             <span class="card-cta">Conferir
               <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
                 stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
